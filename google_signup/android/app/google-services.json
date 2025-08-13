@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "236212730133",
+    "project_id": "rootments-signup",
+    "storage_bucket": "rootments-signup.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:236212730133:android:48f5d057b28d95a192111c",
+        "android_client_info": {
+          "package_name": "com.example.google_signup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJqAcOfJz9wBll0nqYl585vydKiWx2tQU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
